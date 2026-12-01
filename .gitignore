@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Testing & linting caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Generated PDFs, temporary files, and logs
+*.pdf
+*.tmp
+*.bak
+*.log
+
+# Generated outputs and archives
+output/*
+!output/.gitkeep
+dist/
+build/
+*.egg-info/
+*.zip
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

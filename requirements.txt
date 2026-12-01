@@ -1,0 +1,3 @@
+# Image to PDF Converter requires Pillow for image processing and PDF generation.
+# On Debian/Ubuntu Linux, also ensure python3-tk is installed via apt.
+Pillow>=10.0.0
